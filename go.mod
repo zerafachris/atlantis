@@ -58,7 +58,7 @@ require (
 	github.com/urfave/negroni/v3 v3.1.1
 	github.com/zclconf/go-cty v1.16.3
 	gitlab.com/gitlab-org/api/client-go/v3 v3.62.0
-	go.etcd.io/bbolt v1.4.3
+	go.etcd.io/bbolt v1.5.1
 	go.uber.org/mock v0.6.0
 	go.uber.org/zap v1.27.1
 	go.yaml.in/yaml/v4 v4.0.0
